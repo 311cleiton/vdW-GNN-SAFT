@@ -91,6 +91,16 @@ python src/baselines.py --train-val-csv data/train_val.csv --test-csv data/test1
 One fit per arm, fixed seed, fit on the 18,259-row train split — byte-identical across GNN seeds,
 which is why the baseline rows carry no error bars.
 
+The physically based reference of Section 3.3, the density correlation of Gardas and Coutinho with
+the van der Waals volume as the ion-pair volume, is fit on the same rows:
+
+```bash
+python scripts/gardas_coutinho.py
+```
+
+It prints the three coefficients and the errors on each subset (test set: point MAPE 8.13 %,
+molecule-level MAPE 8.00 %) and checks them against the paper.
+
 ## 5. Hyperparameter search (optional; not needed to reproduce the results)
 
 ```bash

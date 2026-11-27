@@ -34,6 +34,10 @@
 - train.py: its docstring and end-of-run message no longer say that evaluate.py computes a
   molecule-level cluster bootstrap. evaluate.py reports point- and molecule-level MAPE per seed.
 - .gitignore: checkpoints in subfolders of checkpoints/, and the logs/ folder, are ignored too.
+- New scripts/gardas_coutinho.py: it fits the Gardas and Coutinho density correlation, with the van
+  der Waals volume as the ion-pair volume, to the training molecules and scores it on the test set:
+  the physically based reference of the paper's Sections 2.4 and 3.3. It needs only numpy and
+  pandas, and it checks its coefficients and test errors against the paper.
 
 ## [1.0.0] - 2026-07-14
 
